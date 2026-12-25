@@ -1,0 +1,25 @@
+version: 2
+source:
+    kind: oci
+    version: 0.6.14
+    ref: ghcr.io/zerx-lab/fluxdown-server:0.6.14
+    revision: sha256:f0e6191dbf1a418cb393d1e092dbb7a46d74c38d6dbfdfbe7f7f6f19ca82c216
+    tag: 0.6.14
+    image: ghcr.io/zerx-lab/fluxdown-server
+fingerprint: sha256:27e1b447a4c7423cc9e8e9ce9f4b5a0f334d55e9b05c2d04727d176d504fe91b
+status: packaged
+images:
+    - id: fluxdown
+      source_ref: ghcr.io/zerx-lab/fluxdown-server:0.6.14@sha256:f0e6191dbf1a418cb393d1e092dbb7a46d74c38d6dbfdfbe7f7f6f19ca82c216
+      source_digest: sha256:f0e6191dbf1a418cb393d1e092dbb7a46d74c38d6dbfdfbe7f7f6f19ca82c216
+      runtime_ref: registry.lazycat.cloud/peter/zerx-lab/fluxdown-server:d6b616752a83f97e
+application:
+    package: cloud.lazycat.app.fluxdown
+    version: 0.6.15
+    lpk_sha256: a654ff0c24d3caa088314dcd8762ce62b8c08260f288d30e368357be0d846abe
+    changelog: |-
+        <!-- lang:zh -->
+        同步上游镜像 `ghcr.io/zerx-lab/fluxdown-server:0.6.14` 至懒猫商店版本 0.6.15。
+        <!-- lang:en -->
+        Update upstream image `ghcr.io/zerx-lab/fluxdown-server:0.6.14` to LazyCat Store version 0.6.15.
+packaged_at: 2026-12-25T12:43:38.156104308Z

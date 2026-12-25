@@ -48,11 +48,10 @@ application:
             hooks:
               fileSystemAccess: true
               fileInput: true
-
 services:
-
   fluxdown:
-    image: registry.lazycat.cloud/aixinyin/zerx-lab/fluxdown-server:70244bde78c493fb
+    # upstream: ghcr.io/zerx-lab/fluxdown-server:0.6.14@sha256:f0e6191dbf1a418cb393d1e092dbb7a46d74c38d6dbfdfbe7f7f6f19ca82c216
+    image: registry.lazycat.cloud/peter/zerx-lab/fluxdown-server:d6b616752a83f97e
     network_mode: host
     binds:
       - /lzcapp/var/data:/lzcapp/var/data
