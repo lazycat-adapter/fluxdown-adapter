@@ -1,0 +1,7 @@
+buildscript: 'true'
+manifest: ./lzc-manifest.yml
+contentdir: ./content
+icon: ./icon.png
+resource_exports:
+- kind: skills
+  source: ./resources/skills

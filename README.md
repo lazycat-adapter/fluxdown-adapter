@@ -1,2 +1,8 @@
 # fluxdown-adapter
-LazyCat adapter for zerx-lab/fluxdown (Cloner ebdb4abb6c2c3449ef232d9a9a3fd12ff040f7cc64f1ba008dce9c30cd7eeac9)
+
+FluxDown 多协议下载管理器（从 AXY520/lazycat-autopublish 灰度迁移试点）。
+
+- **商店包名**：`cloud.lazycat.app.fluxdown`
+- **上游项目**：https://github.com/zerx-lab/FluxDown
+- **镜像来源**：`ghcr.io/zerx-lab/fluxdown-server`（OCI 源）
+- **发布引擎**：`lazycat-adapter/lazycat-action@v1`（`compat_check: strict`）
